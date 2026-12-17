@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>CV-Soumahoro Khadidjatou Asma</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <header> 
+
+        <img src="photo.svg" alt="photo pour mon CV" width="140">
+   <div>
+       <button id="btn-theme" type="button">Mode sombre</button>
+       <h1> Soumahoro Khadidjatou Asma </h1>
+       <p class="metier"> Administratrice réseau et sécurité </p>
+   </div>
+
+</header>
+
+<main>
+
+<section>
+     <h2> Profil </h2>
+     <p> Titulaire d’une licence en <strong> Cybersécurité et Big Data </strong>, passionnée par les réseaux informatiques et les technologies numériques notamment <em>d’Administrateur réseaux et sécurité</em>. Je possède des connaissances en architecture réseau , adressage IP, routage protocoles TCP/IP ainsi qu’une première pratique d’outils techniques tels que Cisco Packet Tracer sur lequel j’ai installer et configurer des réseaux locaux . J’ai acquis des compétences sur plusieurs projets impact. Polyvalente, je souhaite renforcer et développer mes connaissances au sein d’une organisation tout en développant continuellement mes compétences.</p>
+</section>
+
+<section>
+
+  <h2> Contact </h2> 
+      <p>
+         <button id="btn-tel" type="button">Afficher mon numéro</button>
+          <span id="tel" hidden>+225 07 58 27 72 27</span><br> 
+      </p>
+  <a href="https://www.linkedin.com/in/khadidjatou-soumahoro-1115461a3?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" >LinkedIn</a>
+
+</section>
+
+<section>
+   <h2> Compétences <h2>
+     <input id="recherche" type="search" placeholder="Filtrer mes compétences…">
+     <ul class="tags" id="competences"></ul>    
+</section>
+
+<section>
+  <h2> Langues</h2>
+
+  <ul> 
+      <li>Français <strong> </li>
+      <li>Anglais <strong> </li>
+  </ul>
+</section>
+
+<section>
+<h2> Experiences </h2>
+ <div id="experiences"></div>
+ 
+</section>
+
+<section>
+  <h2>Formation</h2>
+
+  <h3>Licence en Cybersécurité et BigData</h3>
+
+  <p>Université Polytechnique D'Afrique-ISPA 2023-2026 </p>
+
+  <!-- ajouter le certificat Elevate -->
+</section>
+
+</main>
+
+
+<section>
+  <h2>Écris-moi</h2>
+  <form id="contact-form">
+    <label for="nom">Ton nom</label>
+    <input id="nom" name="nom">
+    <label for="message">Ton message</label>
+    <textarea id="message" name="message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+  <p id="merci"></p>
+</section>
+
+
+     <footer>
+          <p>© <span id="annee">2025</span> Asma Khadidjatou Soumahoro</p>           
+     </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
